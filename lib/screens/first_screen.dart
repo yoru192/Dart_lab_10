@@ -26,10 +26,21 @@ class _FirstScreenState extends State<FirstScreen> {
       context: context,
       builder: (BuildContext context) {
         return AlertDialog(
-          content: Text(
-            message,
-            style: const TextStyle(fontSize: 18),
-            textAlign: TextAlign.center,
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Image.asset(
+                'assets/images/Robot_Emoji_Icon.webp',
+                width: 60,
+                height: 60,
+              ),
+              const SizedBox(height: 16),
+              Text(
+                message,
+                style: const TextStyle(fontSize: 18),
+                textAlign: TextAlign.center,
+              ),
+            ],
           ),
           actions: [
             TextButton(
